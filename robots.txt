@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://oticacristianerodrigues.vercel.app/sitemap.xml
